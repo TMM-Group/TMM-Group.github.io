@@ -1,48 +1,103 @@
 [
   {
-    "id": "mlrap",
-    "name": "MLRAP",
-    "image": "codes/mlrap.png",
-    "summary": "A machine learning workflow for structure–property relationships.",
-    "description": "MLRAP (Machine Learning Regression Analysis Package) is designed to support materials scientists in building regression models and uncovering structure-property relationships. This software provides a user-friendly command-line interface, automating the machine learning workflow in Python. It includes modules for data preprocessing, feature engineering, model evaluation, optimization, and interpretation. By streamlining these processes, MLRAP significantly reduces the workload for users and improves the efficiency of materials research and development.",
+    "id": "phonon-studio",
+    "name": "Phonon-Studio",
+    "category": "Phonon visualization",
+    "image": "codes/phonon-studio.png",
+    "alt": "GaAs atomic displacements beside the selected mode on a phonon dispersion curve.",
+    "summary": "Connect phonon dispersion curves to atomic motion.",
+    "description": "Select a branch and a q point to animate the corresponding vibration. Import your own calculation or search public datasets, then export figures and data.",
     "links": [
       {
-        "label": "Code",
-        "url": "https://github.com/TMM-Group/mlrap"
+        "label": "Open visualizer",
+        "url": "https://tmm-group.github.io/Phonon-Studio/"
       },
       {
-        "label": "Paper",
-        "url": "https://pubs.rsc.org/en/Content/ArticleLanding/2024/MH/D4MH00526K"
-      }
-    ]
-  },
-  {
-    "id": "DieDatabase",
-    "name": "DieDatabase",
-    "image": "codes/DieDatabase.png",
-    "summary": "Predicted dielectric properties for 4,341 compounds.",
-    "description": "DieDatabase is a database containing dielectric tensors predicted by equivariant graph neural network models, and dielectric breakdown strengths calculated by combining phenomenological models with pretrained machine learning interatomic potential models, for 4,341 compounds.",
-    "links": [
-      {
-        "label": "Link",
-        "url": "https://tmm-group.github.io/diedatabase/"
+        "label": "GitHub",
+        "url": "https://github.com/TMM-Group/Phonon-Studio"
       }
     ]
   },
   {
     "id": "NepTrainKit",
+    "legacy_anchor": "3. NepTrainKit",
     "name": "NepTrainKit",
+    "category": "Machine learning",
     "image": "codes/neptrainkit.png",
-    "summary": "Visualize and curate training datasets for neuroevolution potentials.",
-    "description": "NepTrainKit is a Python package for visualizing and manipulating training datasets for NEP.",
+    "alt": "NepTrainKit tools for inspecting atomic structures and training data.",
+    "summary": "Build and curate training datasets for neuroevolution potentials.",
+    "description": "Inspect energies and forces alongside the corresponding atomic structures. Flag outliers, select representative configurations and compare trained models.",
     "links": [
       {
-        "label": "Code",
+        "label": "GitHub",
         "url": "https://github.com/aboys-cb/NepTrainKit"
       },
       {
         "label": "Paper",
+        "url": "https://doi.org/10.1016/j.cpc.2025.109859"
+      },
+      {
+        "label": "Preprint",
         "url": "https://arxiv.org/abs/2506.01868"
+      }
+    ]
+  },
+  {
+    "id": "shanhai-library",
+    "name": "ShanHai-Library",
+    "category": "Literature management",
+    "image": "codes/shanhai-library.png",
+    "alt": "ShanHai Library with subject folders, full-text search results and a bilingual abstract.",
+    "summary": "Search papers and supporting information in your local library.",
+    "description": "Find a compound in a paper and a calculation method in its supplement. Group papers by project, save searches and compare results across studies.",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/TMM-Group/ShanHai-Library"
+      },
+      {
+        "label": "English guide",
+        "url": "https://github.com/TMM-Group/ShanHai-Library/blob/main/README.en.md"
+      }
+    ]
+  },
+  {
+    "id": "mlrap",
+    "legacy_anchor": "1. mlrap",
+    "name": "MLRAP",
+    "category": "Regression analysis",
+    "image": "codes/mlrap.png",
+    "alt": "MLRAP workflow from preprocessing and feature selection to model evaluation and interpretation.",
+    "summary": "Model relationships between crystal structure and material properties.",
+    "description": "Use the Machine Learning Regression Analysis Package to prepare data, select features and tune regression models from the command line. Compare model performance and interpret predictions.",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/TMM-Group/mlrap"
+      },
+      {
+        "label": "Related paper",
+        "url": "https://doi.org/10.1039/D4MH00526K"
+      }
+    ]
+  },
+  {
+    "id": "DieDatabase",
+    "legacy_anchor": "2. DieDatabase",
+    "name": "DieDatabase",
+    "category": "Database",
+    "image": "codes/DieDatabase.png",
+    "alt": "DieDatabase results for predicted dielectric properties.",
+    "summary": "Look up predicted dielectric properties for 4,341 compounds.",
+    "description": "Explore dielectric tensors predicted by equivariant graph neural networks and breakdown strengths estimated using phenomenological models and machine learning interatomic potentials.",
+    "links": [
+      {
+        "label": "Open database",
+        "url": "https://tmm-group.github.io/diedatabase/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/TMM-Group/diedatabase"
       }
     ]
   }

@@ -1,14 +1,27 @@
 {
   "published": [
     {
+      "id": 51,
+      "year": "2026",
+      "title": "Intrinsic and Strain-Tunable Optoelectronic Properties of B-Site-Ordered Anti-Ruddlesden–Popper Ca<sub>8</sub>NClPn<sub>4</sub> (Pn = Sb, Bi): A First-Principles Study",
+      "authors": "Chunbao Feng, Hao Qu, Yuhang Li, Jiangyu Yang, Yunyi Zhou, Xiaohan Wu, Shichang Li, Dengfeng Li, <strong>Gang Tang</strong>",
+      "citation": "<em>Journal of Materials Chemistry A</em>, published online 7 December 2026.",
+      "notes": "",
+      "link": "https://doi.org/10.1039/D6TA08938K",
+      "status": "published",
+      "topics": [
+        "Electronic & optical"
+      ]
+    },
+    {
       "id": 50,
       "year": "2026",
       "title": "Microscopic origin of optical-phonon-dominated lattice thermal transport in A-site ordered X<sub>6</sub>N<sub>2</sub>SbBi (X = Mg, Ca, Sr) double antiperovskites",
       "authors": "Xiefei Song, <strong>Gang Tang</strong>*, Wenzhong Li, Yan Cai, Yuqiong Shan, Xiangjie Chen, Yao He*, Hai-Ping Cheng",
-      "citation": "<em>Materials Today Physics</em> 2026, accepted.",
+      "citation": "<em>Materials Today Physics</em> 2026, 68, 102240.",
       "notes": "",
-      "link": "",
-      "status": "accepted",
+      "link": "https://doi.org/10.1016/j.mtphys.2026.102240",
+      "status": "published",
       "topics": [
         "Thermal transport",
         "Electronic & optical"
@@ -338,7 +351,7 @@
       "authors": "<strong>Gang Tang</strong>*, Xiaohan Liu, Shihao Wang, Tao Hu, Chunbao Feng, Cheng Zhu, Bonan Zhu, Jiawang Hong*",
       "citation": "<em>Materials Horizons</em> 2024, 11, 5320-5330.",
       "notes": "",
-      "link": "https://pubs.rsc.org/en/Content/ArticleLanding/2024/MH/D4MH00526K",
+      "link": "https://doi.org/10.1039/D4MH00526K",
       "status": "published",
       "topics": [
         "Electronic & optical"
@@ -364,7 +377,7 @@
       "authors": "Qi Ren, Dali Chen, Lixiang Rao, Yingzhuo Lun, <strong>Gang Tang</strong>*, Jiawang Hong*",
       "citation": "<em>Journal of Materials Chemistry A</em> 2024, 12, 1157-1165.",
       "notes": "",
-      "link": "https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta05690b",
+      "link": "https://doi.org/10.1039/D3TA05690B",
       "status": "published",
       "topics": [
         "Thermal transport",
@@ -417,7 +430,7 @@
       "authors": "Hongxia Zhong, Zhengyu Xu, Chunbao Feng, Xiaoying Wan, Jiahui Li, Hai Wang, <strong>Gang Tang</strong>*",
       "citation": "<em>Nanoscale</em> 2023, 15, 11560-11568.",
       "notes": "",
-      "link": "https://pubs.rsc.org/en/content/articlelanding/2023/nr/d3nr00676j",
+      "link": "https://doi.org/10.1039/D3NR00676J",
       "status": "published",
       "topics": [
         "Electronic & optical"
@@ -443,7 +456,7 @@
       "authors": "Chunbao Feng, Changhe Wu, Xin Luo, Tao Hu, Fanchuan Chen, Shichang Li, Shengnan Duan, Wenjie Hou, Dengfeng Li*, <strong>Gang Tang</strong>*, Gang Zhang*",
       "citation": "<em>Journal of Semiconductors</em> 2023, 44, 102101.",
       "notes": "",
-      "link": "https://www.jos.ac.cn/en/article/id/cb5a439a-dba6-4ad5-9a08-40cba7209f64",
+      "link": "https://doi.org/10.1088/1674-4926/44/10/102101",
       "status": "published",
       "topics": [
         "Electronic & optical"
@@ -662,36 +675,52 @@
   ],
   "manuscripts": [
     {
-      "html": "Recent Advances in Nitride Perovskites, <em>J. Phys. Condensed Matter</em> (submitted, invited review)",
-      "status": "submitted",
-      "topics": [
-        "Materials physics"
-      ]
-    },
-    {
-      "html": "Progress in Antiperovskite Materials for Optoelectronic Applications, <em>Chem. Commun.</em> (submitted, invited review)",
-      "status": "submitted",
-      "topics": [
-        "Electronic & optical"
-      ]
-    },
-    {
-      "html": "Soft-Mode Renormalization Drives Anomalous Lattice Thermal Conductivity Enhancement at the Ferroelectric Phase Transition \r\n  in Chalcohalide Antiperovskite Ag<sub>3</sub>SI <em>Adv. Funct. Mater.</em> (submitted)",
-      "status": "submitted",
+      "title": "Soft-Mode Renormalization Drives Anomalous Lattice Thermal Conductivity Enhancement at the Ferroelectric Phase Transition in Chalcohalide Antiperovskite Ag<sub>3</sub>SI",
+      "journal": "Physical Review B",
+      "status": "revision submitted",
       "topics": [
         "Thermal transport",
         "Ferroics & dielectrics"
       ]
     },
     {
-      "html": "Strong Antibonding States and Higher-Order Anharmonicity Govern Ultralow Lattice Thermal Conductivity in LowTemperature γ-Ag<sub>3</sub>SI, \r\n  <em>Nano Lett.</em> (submitted)",
-      "status": "submitted",
+      "title": "Strong Antibonding States and Higher-Order Anharmonicity Govern Ultralow Lattice Thermal Conductivity in Low-Temperature γ-Ag<sub>3</sub>SI",
+      "journal": "Physical Review B",
+      "status": "revision submitted",
       "topics": [
         "Thermal transport"
       ]
     },
     {
-      "html": "Univesial Coexistence of Second-Order Jahn-Teller Effect and Antiferrodistortive Distortion in Ferroelectric Nitride Perovskites, <em>Phys. Rev. Lett.</em> (in preparation)",
+      "title": "Microscopic Origin of the Strain-Enhanced Piezoelectric Response in ZnTiN<sub>2</sub>",
+      "authors": "Jiayi Wu, Ziyun Shang, Zixuan Yan, Ruizhi Li, <strong>Gang Tang</strong>*, Hongxia Zhong*",
+      "journal": "Applied Physics Letters",
+      "status": "revision submitted",
+      "topics": [
+        "Ferroics & dielectrics"
+      ]
+    },
+    {
+      "title": "Recent Advances in Nitride Perovskites",
+      "journal": "Journal of Physics: Condensed Matter",
+      "notes": "Invited review",
+      "status": "submitted",
+      "topics": [
+        "Materials physics"
+      ]
+    },
+    {
+      "title": "Progress in Antiperovskite Materials for Optoelectronic Applications",
+      "journal": "Chemical Communications",
+      "notes": "Invited review",
+      "status": "submitted",
+      "topics": [
+        "Electronic & optical"
+      ]
+    },
+    {
+      "title": "Universal Coexistence of Second-Order Jahn-Teller Effect and Antiferrodistortive Distortion in Ferroelectric Nitride Perovskites",
+      "journal": "Physical Review Letters",
       "status": "in preparation",
       "topics": [
         "Ferroics & dielectrics"
