@@ -59,9 +59,17 @@ Caidong Shuang 的现有照片两侧留白较多，页面对这张照片作了�
 
 化学下标可写成 `N<sub>3</sub>`，作者强调可写成 `<strong>Gang Tang</strong>`。论文总数和年份导航会自动更新。
 
-投稿中论文见 `manuscripts`，沿用现有记录的 `status` 和 `html` 字段。论文正式接收后，在 `published` 中增加完整记录，并从 `manuscripts` 移除对应条目。
+投稿中论文放在 `manuscripts`，填写 `title`、`journal`、`status` 和 `topics`。按需填写作者 `authors` 和备注 `notes`。准备中、已投稿、修回稿已提交分别用 `"in preparation"`、`"submitted"` 和 `"revision submitted"`。状态只需要写一次。论文正式接收后，在 `published` 中增加完整记录，并从 `manuscripts` 移除对应条目。
+
+论文上线后将原记录的 `status` 改为 `"published"`，更新 `citation` 和 `link`，保留原编号。有 DOI 时优先使用完整的 `https://doi.org/...` 链接，便于读者搜索。搜索和主题筛选覆盖论文与稿件，二者分开计数。选择具体年份时只显示有发表年份的论文。
 
 JSON 中字符串要使用英文双引号，记录之间要有逗号，列表最后一项后面不要加逗号。正文中如需英文双引号，写成 `\"`。
+
+## 更新软件
+
+按希望的展示顺序排列 `data/software.json` 中的条目，首页和 Software 页会一起更新。已有软件保留 `id` 和 `legacy_anchor`，确保之前分享的链接继续可用。
+
+新增时复制一条记录，设置唯一的 `id`，删除复制来的 `legacy_anchor`。填写名称 `name`、类别 `category`、一句话简介 `summary` 和具体用途 `description`。原始截图放在 `codes/` 下，`image` 填写相对路径，`alt` 简述图中内容。`links` 的第一项是主按钮，后面可以放代码仓库、文档或论文链接。
 
 ## 在这台电脑上更新和预览
 
@@ -82,10 +90,10 @@ JSON 中字符串要使用英文双引号，记录之间要有逗号，列表最
 
    ```powershell
    python scripts/build.py
-   python -m unittest discover -s tests -k test_pages_local_links_and_assets
+   python -m unittest discover -s tests -v
    ```
 
-   仓库中的旧资料一致性测试用于最初的改版验收，固定比较当时的 50 篇论文和 5 篇稿件。以后新增或修订论文时，该项测试也需要维护；上面的日常链接检查不依赖固定论文数量。
+   检查会核对历史论文、当前论文与稿件、软件顺序、图片和站内链接。新增论文不需要手动修改总数。
 
 3. 启动本地预览：
 
